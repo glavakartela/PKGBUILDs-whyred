@@ -3,7 +3,7 @@
 # AutoUpdateSubmodule: lvgl https://github.com/lvgl/lvgl.git
 pkgname=buffyboard
 pkgver=3.6.0
-pkgrel=20261218170932
+pkgrel=20261227214327
 pkgdesc="Touch-enabled on-screen keyboard for virtual terminals (BuffyBox suite)"
 arch=('aarch64')
 url="https://gitlab.nura.eco/nura/buffybox"
@@ -11,7 +11,7 @@ license=('GPL3')
 depends=('libinih' 'libinput' 'libxkbcommon' 'systemd-libs' 'libdrm')
 makedepends=('meson' 'ninja' 'scdoc' 'pkgconf' 'cmake')
 backup=('etc/buffyboard.conf')
-_commit=ab789c79e628e4a1aa3bf99283f981f22624d8b5
+_commit=176cc0b993dde868d80b519f3bab675ac42c1b8f
 _lvgl_commit=a57f5f6880774798fed780267f0c7f7ed28e4973
 source=(
 	"buffybox-$_commit.tar.gz::https://gitlab.nura.eco/nura/buffybox/-/archive/$_commit/buffybox-$_commit.tar.gz"
